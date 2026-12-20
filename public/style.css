@@ -29,3 +29,10 @@ aside{position:sticky;top:76px}.dimg{height:130px;background:var(--l);display:gr
 .pwrap{position:relative}.pwrap input{padding-right:60px}.pwrap .eye{position:absolute;right:5px;top:9px;min-height:38px;width:44px;padding:0;margin:0;font-size:18px}
 input.bad{border-color:#d92d20;background:#fff5f4;box-shadow:0 0 0 3px rgba(217,45,32,.15)}
 .amsg{display:none;margin:6px 0;padding:10px 14px;border-radius:10px;background:#fef3f2;color:#b42318;font-weight:600}.amsg.show{display:block}.amsg.ok{background:#ecfdf3;color:#067647}
+
+.rules{list-style:none;margin:6px 0 10px;padding:0;font-size:14px;color:#667085}.rules li{margin:2px 0}.rules li::before{content:"○ "}.rules li.ok{color:#067647}.rules li.ok::before{content:"✓ "}.rules li.bad{color:#b42318}.rules li.bad::before{content:"✕ "}
+div.rules.ok{color:#067647;font-weight:600}div.rules.bad{color:#b42318;font-weight:600}
+button:disabled{opacity:.6;cursor:wait}
+
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}.roles button{margin:0}.roles button.sel{background:var(--p);border-color:var(--p);color:#fff}
+.pend{background:#fffaeb;border:1px solid #fedf89;color:#93370d;margin:10px 0}
