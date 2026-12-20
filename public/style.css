@@ -36,3 +36,5 @@ button:disabled{opacity:.6;cursor:wait}
 
 .roles{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}.roles button{margin:0}.roles button.sel{background:var(--p);border-color:var(--p);color:#fff}
 .pend{background:#fffaeb;border:1px solid #fedf89;color:#93370d;margin:10px 0}
+
+.cnt{display:block;text-align:right;color:#667085;margin:-2px 0 6px}
